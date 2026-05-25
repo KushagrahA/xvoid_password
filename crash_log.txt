@@ -1,0 +1,232 @@
+﻿d:\Desktop\password\src-tauri\target\debug\vault.exe : 
+At line:1 char:29
++ ... ACE="full"; d:\Desktop\password\src-tauri\target\debug\vault.exe 2>&1 ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+thread 'main' (19728) panicked at src\lib.rs:41:13:
+there is no reactor running, must be called from the context of a Tokio 1.x runtime
+stack backtrace:
+   0:     0x7ff664056352 - std::backtrace_rs::backtrace::win64::trace
+                               at /rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library\std\src\..\.
+.\backtrace\src\backtrace\win64.rs:85
+   1:     0x7ff664056352 - std::backtrace_rs::backtrace::trace_unsynchronized
+                               at /rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library\std\src\..\.
+.\backtrace\src\backtrace\mod.rs:66
+   2:     0x7ff664056352 - std::sys::backtrace::_print_fmt
+                               at 
+/rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library\std\src\sys\backtrace.rs:74
+   3:     0x7ff664056352 - std::sys::backtrace::impl$0::print::impl$0::fmt
+                               at 
+/rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library\std\src\sys\backtrace.rs:44
+   4:     0x7ff664061911 - core::fmt::write
+                               at 
+/rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library\core\src\fmt\mod.rs:0
+   5:     0x7ff664038274 - std::io::default_write_fmt
+                               at 
+/rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library\std\src\io\mod.rs:639
+   6:     0x7ff664038274 - std::io::Write::write_fmt<std::sys::stdio::windows::Stderr>
+                               at 
+/rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library\std\src\io\mod.rs:1994
+   7:     0x7ff66404cea0 - std::sys::backtrace::BacktraceLock::print
+                               at 
+/rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library\std\src\sys\backtrace.rs:47
+   8:     0x7ff66404cea0 - std::panicking::default_hook::closure$0
+                               at 
+/rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library\std\src\panicking.rs:292
+   9:     0x7ff66404ccb8 - std::panicking::default_hook
+                               at 
+/rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library\std\src\panicking.rs:319
+  10:     0x7ff66404d1d2 - std::panicking::panic_with_hook
+                               at 
+/rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library\std\src\panicking.rs:825
+  11:     0x7ff66404cf74 - std::panicking::panic_handler::closure$0
+                               at 
+/rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library\std\src\panicking.rs:698
+  12:     0x7ff66404787f - 
+std::sys::backtrace::__rust_end_short_backtrace<std::panicking::panic_handler::closure_env$0,never$>
+                               at 
+/rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library\std\src\sys\backtrace.rs:182
+  13:     0x7ff66403537e - std::panicking::panic_handler
+                               at 
+/rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library\std\src\panicking.rs:689
+  14:     0x7ff66406e60d - core::panicking::panic_fmt
+                               at 
+/rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library\core\src\panicking.rs:80
+  15:     0x7ff663dcb7cc - core::panicking::panic_display<tokio::runtime::handle::TryCurrentError>
+                               at 
+/rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library\core\src\panicking.rs:259
+  16:     0x7ff663840e9f - 
+tokio::task::spawn::spawn_inner<enum2$<vault_lib::run::closure$0::async_block_env$0> >
+                               at 
+C:\Users\kusha\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tokio-1.50.0\src\task\spawn.rs:212
+  17:     0x7ff663841247 - 
+tokio::task::spawn::spawn<enum2$<vault_lib::run::closure$0::async_block_env$0> >
+                               at 
+C:\Users\kusha\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tokio-1.50.0\src\task\spawn.rs:183
+  18:     0x7ff6635daebc - vault_lib::run::closure$0
+                               at D:\Desktop\password\src-tauri\src\lib.rs:41
+  19:     0x7ff66365eac8 - core::ops::function::FnOnce::call_once<vault_lib::run::closure_env$0,tuple$
+<ref_mut$<tauri::app::App<tauri_runtime_wry::Wry<enum2$<tauri::EventLoopMessage> > > > > >
+                               at 
+/rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library\core\src\ops\function.rs:250
+  20:     0x7ff6637ee6ee - alloc::boxed::impl$31::call_once<tuple$<ref_mut$<tauri::app::App<tauri_runt
+ime_wry::Wry<enum2$<tauri::EventLoopMessage> > > > >,dyn$<core::ops::function::FnOnce<tuple$<ref_mut$<
+tauri::app::App<tauri_runtime_wry::Wry<enum2$<tauri::EventLoopMessage> > > > >,
+                               at 
+/rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library\alloc\src\boxed.rs:2206
+  21:     0x7ff6635d3560 - tauri::app::setup<tauri_runtime_wry::Wry<enum2$<tauri::EventLoopMessage> > 
+>
+                               at 
+C:\Users\kusha\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-2.10.3\src\app.rs:2380
+  22:     0x7ff6635caf9a - tauri::app::impl$16::make_run_event_loop_callback::closure$0<tauri_runtime_
+wry::Wry<enum2$<tauri::EventLoopMessage> 
+>,tauri::app::impl$19::run::closure_env$0<tauri_runtime_wry::Wry<enum2$<tauri::EventLoopMessage> > > >
+                               at 
+C:\Users\kusha\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-2.10.3\src\app.rs:1298
+  23:     0x7ff6637d0346 - tauri_runtime_wry::handle_event_loop<enum2$<tauri::EventLoopMessage> >
+                               at C:\Users\kusha\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\
+tauri-runtime-wry-2.10.1\src\lib.rs:4035
+  24:     0x7ff6637d3a46 - tauri_runtime_wry::make_event_handler::closure$0<enum2$<tauri::EventLoopMes
+sage>,tauri::app::impl$16::make_run_event_loop_callback::closure_env$0<tauri_runtime_wry::Wry<enum2$<t
+auri::EventLoopMessage> >,tauri::app::impl$19::run::closure_env$0<tauri_runtime
+                               at C:\Users\kusha\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\
+tauri-runtime-wry-2.10.1\src\lib.rs:3174
+  25:     0x7ff6638baf3c - tao::platform_impl::platform::event_loop::impl$3::run_return::closure$0<enu
+m2$<tauri_runtime_wry::Message<enum2$<tauri::EventLoopMessage> > >,tauri_runtime_wry::make_event_handl
+er::closure_env$0<enum2$<tauri::EventLoopMessage>,tauri::app::impl$16::make_run
+                               at C:\Users\kusha\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\
+tao-0.34.6\src\platform_impl\windows\event_loop.rs:245
+  26:     0x7ff663c5a8d5 - alloc::boxed::impl$32::call_mut<tuple$<enum2$<tao::event::Event<enum2$<taur
+i_runtime_wry::Message<enum2$<tauri::EventLoopMessage> > > > 
+>,ref_mut$<enum2$<tao::event_loop::ControlFlow> > 
+>,dyn$<core::ops::function::FnMut<tuple$<enum2$<tao::event::Event<enum
+                               at 
+/rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library\alloc\src\boxed.rs:2213
+  27:     0x7ff663b9c2e7 - tao::platform_impl::platform::event_loop::runner::impl$3::call_event_handle
+r::closure$0<enum2$<tauri_runtime_wry::Message<enum2$<tauri::EventLoopMessage> > > >
+                               at C:\Users\kusha\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\
+tao-0.34.6\src\platform_impl\windows\event_loop\runner.rs:251
+  28:     0x7ff663c4f434 - core::panic::unwind_safe::impl$25::call_once<tuple$<>,tao::platform_impl::p
+latform::event_loop::runner::impl$3::call_event_handler::closure_env$0<enum2$<tauri_runtime_wry::Messa
+ge<enum2$<tauri::EventLoopMessage> > > > >
+                               at 
+/rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library\core\src\panic\unwind_safe.rs:274
+  29:     0x7ff663bfcc54 - std::panicking::catch_unwind::do_call<core::panic::unwind_safe::AssertUnwin
+dSafe<tao::platform_impl::platform::event_loop::runner::impl$3::call_event_handler::closure_env$0<enum
+2$<tauri_runtime_wry::Message<enum2$<tauri::EventLoopMessage> > > > >,tuple$<> 
+                               at 
+/rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library\std\src\panicking.rs:581
+  30:     0x7ff663bf0183 - tauri::error::impl$18::from
+  31:     0x7ff663be4e55 - std::panicking::catch_unwind
+                               at 
+/rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library\std\src\panicking.rs:544
+  32:     0x7ff663be4e55 - std::panic::catch_unwind<core::panic::unwind_safe::AssertUnwindSafe<tao::pl
+atform_impl::platform::event_loop::runner::impl$3::call_event_handler::closure_env$0<enum2$<tauri_runt
+ime_wry::Message<enum2$<tauri::EventLoopMessage> > > > >,tuple$<> >
+                               at 
+/rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library\std\src\panic.rs:359
+  33:     0x7ff663b9a25f - tao::platform_impl::platform::event_loop::runner::EventLoopRunner<enum2$<ta
+uri_runtime_wry::Message<enum2$<tauri::EventLoopMessage> > > 
+>::catch_unwind<enum2$<tauri_runtime_wry::Message<enum2$<tauri::EventLoopMessage> > 
+>,tuple$<>,tao::platform_impl::platf
+                               at C:\Users\kusha\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\
+tao-0.34.6\src\platform_impl\windows\event_loop\runner.rs:156
+  34:     0x7ff663b9c11b - tao::platform_impl::platform::event_loop::runner::EventLoopRunner<enum2$<ta
+uri_runtime_wry::Message<enum2$<tauri::EventLoopMessage> > > 
+>::call_event_handler<enum2$<tauri_runtime_wry::Message<enum2$<tauri::EventLoopMessage> > > >
+                               at C:\Users\kusha\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\
+tao-0.34.6\src\platform_impl\windows\event_loop\runner.rs:243
+  35:     0x7ff663b9bf27 - tao::platform_impl::platform::event_loop::runner::EventLoopRunner<enum2$<ta
+uri_runtime_wry::Message<enum2$<tauri::EventLoopMessage> > > 
+>::call_new_events<enum2$<tauri_runtime_wry::Message<enum2$<tauri::EventLoopMessage> > > >
+                               at C:\Users\kusha\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\
+tao-0.34.6\src\platform_impl\windows\event_loop\runner.rs:399
+  36:     0x7ff663b9b37c - tao::platform_impl::platform::event_loop::runner::EventLoopRunner<enum2$<ta
+uri_runtime_wry::Message<enum2$<tauri::EventLoopMessage> > > 
+>::move_state_to<enum2$<tauri_runtime_wry::Message<enum2$<tauri::EventLoopMessage> > > >
+                               at C:\Users\kusha\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\
+tao-0.34.6\src\platform_impl\windows\event_loop\runner.rs:311
+  37:     0x7ff6639a2703 - tao::platform_impl::platform::event_loop::runner::EventLoopRunner<enum2$<ta
+uri_runtime_wry::Message<enum2$<tauri::EventLoopMessage> > > 
+>::poll<enum2$<tauri_runtime_wry::Message<enum2$<tauri::EventLoopMessage> > > >
+                               at C:\Users\kusha\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\
+tao-0.34.6\src\platform_impl\windows\event_loop\runner.rs:205
+  38:     0x7ff6638babb7 - tao::platform_impl::platform::event_loop::EventLoop<enum2$<tauri_runtime_wr
+y::Message<enum2$<tauri::EventLoopMessage> > > 
+>::run_return<enum2$<tauri_runtime_wry::Message<enum2$<tauri::EventLoopMessage> > 
+>,tauri_runtime_wry::make_event_handler::closure_env
+                               at C:\Users\kusha\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\
+tao-0.34.6\src\platform_impl\windows\event_loop.rs:254
+  39:     0x7ff6638bb3ef - tao::platform_impl::platform::event_loop::EventLoop<enum2$<tauri_runtime_wr
+y::Message<enum2$<tauri::EventLoopMessage> > > 
+>::run<enum2$<tauri_runtime_wry::Message<enum2$<tauri::EventLoopMessage> > 
+>,tauri_runtime_wry::make_event_handler::closure_env$0<enum
+                               at C:\Users\kusha\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\
+tao-0.34.6\src\platform_impl\windows\event_loop.rs:229
+  40:     0x7ff6636b9683 - 
+tao::event_loop::EventLoop<enum2$<tauri_runtime_wry::Message<enum2$<tauri::EventLoopMessage> > > 
+>::run<enum2$<tauri_runtime_wry::Message<enum2$<tauri::EventLoopMessage> > 
+>,tauri_runtime_wry::make_event_handler::closure_env$0<enum2$<tauri::EventLoopMessag
+                               at 
+C:\Users\kusha\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tao-0.34.6\src\event_loop.rs:224
+  41:     0x7ff6637d5513 - tauri_runtime_wry::impl$45::run<enum2$<tauri::EventLoopMessage>,tauri::app:
+:impl$16::make_run_event_loop_callback::closure_env$0<tauri_runtime_wry::Wry<enum2$<tauri::EventLoopMe
+ssage> >,tauri::app::impl$19::run::closure_env$0<tauri_runtime_wry::Wry<enum2$<
+                               at C:\Users\kusha\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\
+tauri-runtime-wry-2.10.1\src\lib.rs:3118
+  42:     0x7ff6635cb615 - tauri::app::App<tauri_runtime_wry::Wry<enum2$<tauri::EventLoopMessage> > 
+>::run<tauri_runtime_wry::Wry<enum2$<tauri::EventLoopMessage> 
+>,tauri::app::impl$19::run::closure_env$0<tauri_runtime_wry::Wry<enum2$<tauri::EventLoopMessage> > > >
+                               at 
+C:\Users\kusha\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-2.10.3\src\app.rs:1247
+  43:     0x7ff6635cba31 - tauri::app::Builder<tauri_runtime_wry::Wry<enum2$<tauri::EventLoopMessage> 
+> >::run<tauri_runtime_wry::Wry<enum2$<tauri::EventLoopMessage> > >
+                               at 
+C:\Users\kusha\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-2.10.3\src\app.rs:2299
+  44:     0x7ff6635c172f - vault_lib::run
+                               at D:\Desktop\password\src-tauri\src\lib.rs:66
+  45:     0x7ff6635c1129 - vault::main
+                               at D:\Desktop\password\src-tauri\src\main.rs:4
+  46:     0x7ff6635c10bb - core::ops::function::FnOnce::call_once<void (*)(),tuple$<> >
+                               at 
+/rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library\core\src\ops\function.rs:250
+  47:     0x7ff6635c107e - core::hint::black_box
+                               at 
+/rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library\core\src\hint.rs:482
+  48:     0x7ff6635c107e - std::sys::backtrace::__rust_begin_short_backtrace<void (*)(),tuple$<> >
+                               at 
+/rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library\std\src\sys\backtrace.rs:166
+  49:     0x7ff6635c1051 - std::rt::lang_start::closure$0<tuple$<> >
+                               at 
+/rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library\std\src\rt.rs:206
+  50:     0x7ff66403955f - std::rt::lang_start_internal::closure$0
+                               at 
+/rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library\std\src\rt.rs:175
+  51:     0x7ff66403955f - std::panicking::catch_unwind::do_call
+                               at 
+/rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library\std\src\panicking.rs:581
+  52:     0x7ff66403955f - std::panicking::catch_unwind
+                               at 
+/rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library\std\src\panicking.rs:544
+  53:     0x7ff66403955f - std::panic::catch_unwind
+                               at 
+/rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library\std\src\panic.rs:359
+  54:     0x7ff66403955f - std::rt::lang_start_internal
+                               at 
+/rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library\std\src\rt.rs:171
+  55:     0x7ff6635c103a - std::rt::lang_start<tuple$<> >
+                               at 
+/rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library\std\src\rt.rs:205
+  56:     0x7ff6635c1149 - main
+  57:     0x7ff66406b074 - invoke_main
+                               at 
+D:\a\_work\1\s\src\vctools\crt\vcstartup\src\startup\exe_common.inl:78
+  58:     0x7ff66406b074 - __scrt_common_main_seh
+                               at 
+D:\a\_work\1\s\src\vctools\crt\vcstartup\src\startup\exe_common.inl:288
+  59:     0x7ffcfac1e8d7 - BaseThreadInitThunk
+  60:     0x7ffcfbb2c48c - RtlUserThreadStart
+[0318/214513.000:ERROR:ui\gfx\win\window_impl.cc:134] Failed to unregister class Chrome_WidgetWin_0. 
+Error = 1412
